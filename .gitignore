@@ -1,0 +1,6 @@
+﻿__pycache__/
+.env
+*.db
+venv/
+.DS_Store
+agent-social-network/scripts/.demo_agent_keys.json
